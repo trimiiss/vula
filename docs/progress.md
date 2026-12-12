@@ -3,7 +3,7 @@
 ## 2026-12-12: dashboard hosted on Vercel
 
 - Vercel project `vula-dashboard` (team trimiiss-projects, root `apps/dashboard`, Node 22, functions in fra1), linked to
-  `trimiiss/Challenge_3_Cyber` main (auto-deploys on push). Public URL: https://vula-dashboard.vercel.app
+  `trimiiss/vula` main (auto-deploys on push). Public URL: https://vula-dashboard.vercel.app
 - Non-secret env set (Supabase URL/publishable key/ref/pooler, Shadownet RPC, demo mode). **Still to add by hand** in
   Vercel → Settings → Environment Variables, then redeploy: `VULA_AUDITOR_DB_PASSWORD`, `UIBM_ADMIN_DB_PASSWORD`,
   `AUDITOR_PASSWORD`. `VULA_SIGNING_KEY` deliberately NOT on Vercel (attack 7 stays local-only).
@@ -46,7 +46,7 @@
 - **Adoption plan v0.4:** §3.1 market size (ISO 27001 certificates, Supabase developers, Kosovo ICT exports,
   bottom-up year-1 estimate), §3.2 alternatives (QLDB retired, Azure Confidential Ledger, immudb, Azure SQL ledger,
   WORM, SIEM), §10 "Validation so far" (real outcomes only); outreach kit (tracker, email, call script, letter of intent with naming permission) moved to `docs/outreach-kit.md`. Dropped the $19.5M insider-cost figure (large orgs only) and two unsourced claims; bottom-up year 1 = 4–6 customers.
-- Repo `trimiiss/Challenge_3_Cyber` is already **public** (checked via the GitHub API), so Compellio can read it.
+- Repo `trimiiss/vula` is already **public** (checked via the GitHub API), so Compellio can read it.
 
 ### Next (team)
 - Send the outreach emails (adoption plan §10.2), fill the §10.1 tracker, and put real outcomes (calls, LOI) in the

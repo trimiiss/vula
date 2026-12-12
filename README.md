@@ -1,6 +1,6 @@
 # Vula: tamper-evident audit trail anchored on Compellio TARs
 
-[![ci](https://github.com/trimiiss/Challenge_3_Cyber/actions/workflows/ci.yml/badge.svg)](https://github.com/trimiiss/Challenge_3_Cyber/actions/workflows/ci.yml)
+[![ci](https://github.com/trimiiss/vula/actions/workflows/ci.yml/badge.svg)](https://github.com/trimiiss/vula/actions/workflows/ci.yml)
 [![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 *"Vula" = "seal" in Albanian.* BlockJump Open Innovation Challenges 2026, Challenge 03: Cybersecurity.
